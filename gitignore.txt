@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# TypeScript compiled output
+dist/
+
+# Environment variables (contains sensitive data)
+.env
+.env.*
+!.env.example
+
+# Playwright specific
+playwright-report/
+test-results/
+blob-report/
+playwright/.auth/
+*.auth.json
+
+# Test artifacts
+screenshots/
+videos/
+traces/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
